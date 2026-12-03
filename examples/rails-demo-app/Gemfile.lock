@@ -2,10 +2,12 @@ PATH
   remote: ../..
   specs:
     fast-mcp (1.0.0)
+      addressable (~> 2.8)
       base64
       dry-schema (~> 1.14)
       json (~> 2.0)
       mime-types (~> 3.4)
+      rack (~> 3.1)
 
 GEM
   remote: https://rubygems.org/
@@ -81,8 +83,8 @@ GEM
       securerandom (>= 0.3)
       tzinfo (~> 2.0, >= 2.0.5)
       uri (>= 0.13.1)
-    addressable (2.8.7)
-      public_suffix (>= 2.0.2, < 7.0)
+    addressable (2.10.0)
+      public_suffix (>= 2.0.2, < 8.0)
     base64 (0.2.0)
     bcrypt_pbkdf (1.1.1)
     bcrypt_pbkdf (1.1.1-arm64-darwin)
@@ -238,7 +240,7 @@ GEM
     psych (5.2.3)
       date
       stringio
-    public_suffix (6.0.1)
+    public_suffix (7.1.0)
     puma (6.6.0)
       nio4r (~> 2.0)
     raabro (1.4.0)
