@@ -2,10 +2,12 @@ PATH
   remote: ../..
   specs:
     fast-mcp (1.0.0)
+      addressable (~> 2.8)
       base64
       dry-schema (~> 1.14)
       json (~> 2.0)
       mime-types (~> 3.4)
+      rack (~> 3.1)
 
 GEM
   remote: https://rubygems.org/
@@ -243,7 +245,7 @@ GEM
       nio4r (~> 2.0)
     raabro (1.4.0)
     racc (1.8.1)
-    rack (3.1.12)
+    rack (3.1.24)
     rack-session (2.1.0)
       base64 (>= 0.1.0)
       rack (>= 3.0.0)
